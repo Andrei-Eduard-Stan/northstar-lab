@@ -1,0 +1,10 @@
+{
+  "appDisplayName": "Northstar Labs",
+  "appId": "e615a0ad-b85b-4604-bdec-6949c51de87a",
+  "buildEntryPoint": "index.html",
+  "buildPath": "dist",
+  "environmentId": "7cc7cf22-1361-e0da-a00e-02150982dfa3",
+  "repositoryId": "093e6287-ba41-47c2-a8ef-990dc2613df5",
+  "version": "0.0",
+  "buildCommand": "npm run build"
+}
